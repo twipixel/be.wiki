@@ -20,7 +20,7 @@ TweenMax == TweenLite > tween.js > be
 
 tween.js에 초기값 설정(from) 기능이 없어 수동으로 설정하고 tween 합니다. 
 
-대부분 3000개는 60fps 를 유지합니다.
+대부분 3000개는 60fps를 유지합니다.
 
 우측 상단에 breed 버튼으로 250개씩 tween을 추가하며 성능을 비교합니다.
 
