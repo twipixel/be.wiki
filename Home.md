@@ -66,3 +66,11 @@ tween.js에 초기값 설정(from) 기능이 없어 수동으로 설정하고 tw
   var delay = Be.delay(tween, Math.random() * 10).play();
   ```
 
+
+### 테스트 데모 보기
+
+- [테스트 전체 페이지](https://rawgit.com/twipixel/es6-starterkit/master/dist/index.html)
+- [TweenMax](https://rawgit.com/twipixel/es6-starterkit/master/dist/performance-tweenmax/index.html)
+- [TweenLite](https://rawgit.com/twipixel/es6-starterkit/master/dist/performance-tweenlite/index.html)
+- [tween.js](https://rawgit.com/twipixel/es6-starterkit/master/dist/performance-tweenjs/index.html)
+- [Be](https://rawgit.com/twipixel/es6-starterkit/master/dist/performance-be/index.html)
