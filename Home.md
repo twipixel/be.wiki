@@ -16,7 +16,7 @@ TweenMax == TweenLite > tween.js > be
 <br>
 
 ### 테스트 방법
-[PixiJS](http://www.pixijs.com)의 PIXI.Graphics 로 삼각형 3000개 생성하고 반복적으로 떨어지는 tween 을 작성하였습니다.
+[PixiJS](http://www.pixijs.com)의 PIXI.Graphics 로 삼각형 3000개 생성하고 반복적으로 떨어지는 tween을 작성하였습니다.
 
 tween.js에 초기값 설정(from) 기능이 없어 수동으로 설정하고 tween 합니다. 
 
